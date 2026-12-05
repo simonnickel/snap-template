@@ -7,12 +7,12 @@ import SwiftUI
 
 public enum DisplayMode: String, PickableSetting {
 	
-    // TODO-7: Missing localization
+    // TODO-localization: Missing localization
 	public static var title: String { "Display Mode" }
 	
 	public var id: String { self.rawValue }
 	
-	// TODO-7: Missing localization
+	// TODO-localization: Missing localization
 	public var title: String { self.rawValue.uppercasedFirstLetter }
 	
 	

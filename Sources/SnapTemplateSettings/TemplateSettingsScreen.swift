@@ -10,7 +10,7 @@ import SnapTemplateUtil
 import SnapStyle
 import SwiftUI
 
-// TODO-7: Missing localization
+// TODO-localization: Missing localization
 
 public struct TemplateSettingsScreen: View {
 	

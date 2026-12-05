@@ -40,7 +40,7 @@ extension ConfigureTabsScreen {
 						tabsSetting.set(configuration.updated(tabs: tabs))
 					}
 				} footer: {
-                    // TODO-7: Missing localization
+                    // TODO-localization: Missing localization
 					StyleLabel("First 5 tabs are displayed.")
                         .styleListSectionFooterLabel()
 				}
@@ -68,7 +68,7 @@ extension ConfigureTabsScreen {
                             StyleButton {
                                 tabsSetting.set(nil)
                             } content: {
-                                // TODO-7: Missing localization
+                                // TODO-localization: Missing localization
                                 StyleLabel(icon: \.reset) {
                                     StyleStack {
                                         Text("Reset")

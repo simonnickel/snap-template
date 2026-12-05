@@ -60,7 +60,7 @@ The Template comes with:
  
 1. Infrastructure to define dependencies and configuration of SNAP packages ready to go.
 2. Boilerplate to define a navigation hierarchy for the app using [snap-navigation](https://github.com/simonnickel/snap-navigation).
-3. A base settings screen using [snap-settings-service](https://github.com/simonnickel/snap-settings-service) with some theme configuration options. A header and contact section are planned, see [TODO-1](docs/todo/todos.md).
+3. A base settings screen using [snap-settings-service](https://github.com/simonnickel/snap-settings-service) with some theme configuration options. A header and contact section are planned.
 
 <img src="/screenshot.png" height="400">
 <img src="/screenshot-settings.png" height="400">
